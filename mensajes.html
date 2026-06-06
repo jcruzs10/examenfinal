@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Serie II: Envío de Mensajes</title>
+    <link rel="stylesheet" href="mensajes.css">
+</head>
+<body>
+
+    <div class="message-container">
+        <h2>Enviar Nuevo Mensaje</h2>
+        <form id="messageForm">
+            <div class="form-group">
+                <label for="emisor">Tu Usuario (Login_Emisor):</label>
+                <input type="text" id="emisor" placeholder="Ej: ctezop" required>
+            </div>
+            <div class="form-group">
+                <label for="contenido">Mensaje:</label>
+                <textarea id="contenido" rows="4" placeholder="Escribe tu mensaje aquí..." required></textarea>
+            </div>
+            <button type="submit">Enviar Mensaje</button>
+        </form>
+        <div id="statusMensaje"></div>
+    </div>
+
+    <script src="mensajes.js"></script>
+</body>
+</html>
